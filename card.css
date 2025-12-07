@@ -1,0 +1,305 @@
+
+    *
+    {
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box; 
+    }
+    .navbar
+    {
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    padding: 15px;
+    }
+    .q1
+    {
+    animation: abc 2s infinite;
+    }
+    .a1
+    {
+    margin-left: 50px;
+    font-size: 20px;
+    }
+    .menu
+    {
+    display: flex;
+    margin-left: 50%;
+    }
+    .a2
+    {
+    font-size: 20px;
+    padding: 5px;
+    border-right: 1px solid white;
+    margin-left: 5px;
+    &:hover
+    {
+    color: #eaab49;
+    }
+    }
+    .container1
+    {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    }
+    .b1 
+    {
+    display: flex;
+    }
+    .pohan
+    {
+    color:#eaab49;
+    font-size: 25px;
+    margin-right: 10px;
+    }
+    .d1
+    {
+    font-size: 25px;
+    transition: 0.5s;
+    &:hover
+    {
+    color: #eaab49;
+    }
+    }
+    .b2 img
+    {
+    height: 75.0px;
+    }   
+    .b3
+    {
+    display: inline-flex;
+    }
+    .c1 i
+    {
+    font-size: 25px;
+    margin-left: 15px;
+    transition: 0.5s;
+    &:hover
+    {
+    color: #eaab49;
+    }
+    }
+    .container2
+    {
+    margin-top: 20px;
+    display: flex;
+    padding: 5px;
+    align-items: center;
+    }
+    .home_menu
+    {
+    display: inline-flex;
+    margin-left: 20px;
+    }
+    .m1
+    {
+    text-transform: capitalize;
+    font-size: 20px;
+    margin-left: 25px;
+    transition: 0.5s;
+
+    &:hover
+    {
+    color: #eaab49;
+    }
+    }
+    .m1 a
+    {
+    color: black;
+    text-decoration: none;
+    }
+    .search_menu
+    {
+    margin-left: 40%;
+    }
+    .search_menu input
+    {
+    width: 300px;
+    height: 30px;
+    }
+    .glass
+    {
+    margin-left: 10px;
+    border: 1px solid black;
+    padding: 5px 5px 5px 5px ;
+    font-size: 15.5px;
+    }
+    .hr_1
+    {
+    margin-top: 10px;
+    }
+    .container9
+    {
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    }
+    .jamne
+    {
+    width: 70%;
+    height: auto;
+    padding: 10px;
+    }
+    .pqt
+    {
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    }
+    .ay1
+    {
+
+    font-size: 30px; 
+    margin-bottom: 0px;
+    }
+    .ay2
+    {
+    margin-left: 250px;
+    font-size: 30px; 
+    margin-bottom: 20px;
+    }
+    .card
+    {
+    width: 100%;
+    height: 186px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+    .ck1
+    {
+    width: 450px;
+    height: 126px;
+    display: flex;
+    align-items: center;
+    }
+    .ck1 img
+    {
+    width: 100px;
+    height: 126px;
+    background-size: cover;
+    }
+    .cname
+    {
+    width: fit-content;
+    margin-left: 24px;
+    }
+    .c{
+    margin-top: 10px;
+    font-size: 24px;
+    }
+    .d
+    {
+    margin-top: 10px;
+    font-size: 14px;
+    }
+    .e
+    {
+    margin-top: 10px;
+    font-size: 14px;
+    }
+    .ck2
+    {
+    display: flex;
+    margin-right: 100px;
+    }
+    .delte
+    {
+    padding: 15px;
+    }
+    .quantity {
+    margin-top: 5px;
+    margin-left: 25px;
+    width: fit-content;
+    display: flex;
+    border: 2px solid black;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .quantity button {
+    color: black;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    width: 30px;
+    height: auto;
+    text-align: center;
+    transition: background-color 0.2s;
+    }
+
+    .quantity button:hover {
+    background-color: #2980b9;
+    }
+
+    .input-box {
+    width: 40px;
+    text-align: center;
+    border: none;
+    padding: 8px 10px;
+    font-size: 16px;
+    outline: none;
+    }
+
+    /* Hide the number input spin buttons */
+    .input-box::-webkit-inner-spin-button,
+    .input-box::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+    }
+
+    .input-box[type="number"] {
+    -moz-appearance: textfield;
+    }
+    .dabe
+    {
+    margin: 50px auto;
+    width: 25%;
+    height: 500px;
+    background-color: #f7f7f7;
+    padding: 50px;
+    font-weight: 600;
+    }
+    .co
+    {
+        margin-top: 20px;
+    }
+    .selected
+    {
+        background-color: transparent;
+        margin-top: 20px;
+    }
+    .total
+    {
+        margin-top: 35px;
+        font-size: 20.0px;
+    }
+    .tot
+    {
+        margin-left: 70px;
+    }
+    .calculate
+    {
+        margin-top: 20px; 
+        width: 300px;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        background-color: #eaab49;
+        &:hover
+        {
+            border: 1px solid #eaab49;
+            background-color: transparent;
+            cursor: pointer;
+            color: #eaab49;
+        }
+    }

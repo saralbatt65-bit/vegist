@@ -1,0 +1,137 @@
+*
+{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body
+{
+    background-color: rgba(255,244,234,255)
+}
+.container
+{
+    width: 100%;
+    display: flex;
+}
+.left
+{
+    width: 20%;
+    padding: 20px;
+    margin-top: 75px;
+    margin-left: 20px;
+}
+.menu
+{
+    width: 90%;
+    height: 550px;
+    background-color: white;
+    border-radius: 24px;
+    border: 1px solid black;
+    padding: 5px;
+    overflow: hidden;
+    overflow-y: scroll;
+}
+.menu::-webkit-scrollbar
+{
+    display: none;
+}
+.a1
+{
+    
+    margin: 50px auto 15px auto;
+    width: 120px;
+    height: 100px;
+    background-image: url(img/leaf.png);
+    background-size: cover;
+    
+}
+.a2
+{
+    text-align: center;
+}
+.a2 a
+{
+    text-decoration: none;
+    color: black;
+}
+.a3
+{
+    margin: 15px auto 15px auto;
+    width: fit-content;
+    
+    color: rgb(0, 0, 0);
+    text-transform: capitalize;
+    padding: 10px;
+    
+}
+.a3 a
+{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 30px;
+    padding: 5px;
+    border-bottom: 1px solid black;
+    &:hover
+    {
+        background-color: orange;
+        color: white;
+        cursor: pointer;
+        border-radius: 12px;
+        border-bottom: none;
+    }
+}
+.right
+{
+    width: 80%;
+}
+.navbar
+{
+    width: 100%;
+    display: flex;
+    margin-top: 20px;
+    font-size: 25px;
+    
+}
+.c1
+{
+   
+    font-size: 25px ;
+    text-transform: capitalize;
+    color: black;
+}
+.container1
+{
+    width: 80%;
+    height: 500px;
+    background-color: white;
+    margin: 50px auto 15px auto;
+    border-radius: 12px;
+    border: 1px solid black;
+    padding: 5px;
+}
+.row1
+{
+    display: flex;
+    justify-content: space-around
+}
+.b1
+{
+    width: 300px;
+    height: 150px;
+    margin-top: 50px;
+    border: 1px solid black;
+    font-size: 30px;
+    padding: 50px 50px;
+    text-transform: capitalize;
+    background-color: rgba(255,244,234,255);
+    background-size: cover;
+    background-position: bottom;
+    border: 5px solid gainsboro;
+    border-radius: 12px;
+    
+}
+.b1 a
+{
+    text-decoration: none;
+    color: black;
+}

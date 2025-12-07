@@ -1,0 +1,282 @@
+    *
+    {
+        margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+        font-family: sans-serif ;
+    }
+    .navbar2
+    {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    
+    
+    }
+    .section1
+    {
+        display: flex;
+        margin-left: 5%;
+    }
+    .call_icon
+    {
+        color:#eaab49;
+        font-size: 16px;
+        margin-right: 10px;
+    }
+    .num
+    {
+        font-size: 16px;
+        transition: 0.5s;
+        &:hover
+        {
+            color: #eaab49;
+        }
+    }
+    .section2
+    {
+        margin-left: 30%;
+    }
+    .section2 img
+    {
+        width: 100px;
+        height: 50.21px;
+        background-size: cover;
+    }   
+    .section3
+    {
+        display: inline-flex;
+        margin-left: 30%;
+    }
+    .toggle i
+    {
+        display: none;
+        font-size: 25px;
+        margin-left: 1cm;
+        transition: 0.5s;
+        &:hover
+        {
+            color: #eaab49;
+        }
+    }
+    
+    .search_icon i
+    {
+        display: none;
+        font-size: 25px;
+        margin-left: 1cm;
+        transition: 0.5s;
+        &:hover
+        {
+            color: #eaab49;
+        }
+    }
+    .usre a i,.heart a i,.shop_icon  a i
+    {
+        color: black;
+        font-size: 25px;
+        margin-left: 1cm;
+        transition: 0.5s;
+        &:hover
+        {
+            color: #eaab49;
+        }
+    }
+    .navbar3
+    {
+        margin-top: 10px;
+        display: flex;
+        padding: 10px;
+        align-items: center;
+    }
+    .home_menu
+    {
+        display: inline-flex;
+        margin-left: 20px;
+    }
+    .menus
+    {
+        text-transform: capitalize;
+        font-size: 20px;
+        margin-left: 25px;
+        transition: 0.5s;
+        
+        &:hover
+        {
+            color: #eaab49;
+        }
+    }
+    .menus a
+    {
+        color: black;
+        text-decoration: none;
+    }
+    .search_menu
+    {
+        margin-left: 35%;
+    }
+    .search_menu input
+    {
+        width: 300px;
+        height: 30px;
+    }
+    .glass
+    {
+        margin-left: 10px;
+        border: 1px solid black;
+        padding: 5px 5px 5px 5px ;
+        font-size: 15.5px;
+    }
+    .hr_1
+    {
+        margin-top: 10px;
+    }
+    /* navbar2 */
+    .navbar4
+    {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 100vh;
+        width: 250px;
+        background-color: rgba(255, 255, 255, 0.288);
+        box-shadow: -10px 0 10px rgba(0,0,0,0.1);
+        flex-direction: column;
+        display: none;
+        backdrop-filter: blur(5.0px) ;
+        z-index: 1000;
+
+    }
+    .navbar4.visible {
+        display: flex;
+    }
+    .navbar4 li
+    {
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.288);
+        margin-left: 20%;
+        font-size: 20px;
+        list-style: none;
+        line-height: 50px;
+        transition: 1s;
+        &:hover 
+        {
+            background-color: #eaab49;
+            color: rgb(255, 255, 255,); ;
+            cursor: pointer;
+        }
+    }
+    .close
+    {
+        width: 90%;
+        font-size: 25px;
+        margin-top: 25px;
+        margin-left: 85.0%;
+    }
+    .navbar4 a
+    {
+        width: 100%;
+    }
+    @media (max-width: 1384px) 
+    {
+        .menus
+        {
+            font-size: 15px ;
+        }
+        .search_menu input
+        {
+            width: 200px;
+            height: 20px;
+        }
+        .glass
+        {
+            margin-left: 10px;
+            border: 1px solid black;
+            padding: 5px 5px 5px 5px ;
+            font-size: 10.5px;
+        }
+    }
+    @media (max-width: 1200px) {
+
+        .toggle i 
+        {
+            display: block;
+        }
+        .search_icon i
+        {
+            display: block;
+        }
+        .navbar3
+        {
+            display: none;
+        }
+        .hr_1
+        {
+            display: none;
+        }
+        .navbar2
+        {
+        width: 100%;
+        padding: 20px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        
+        }
+        .section1
+        {
+            display: flex;
+            margin-left: 0%;
+        }
+        .section2
+        {
+            margin-left: 0%;
+        }
+        .section3
+         {
+            margin-left: 0%;
+         }
+    }
+    @media (max-width: 625px) 
+    {
+         .section1
+         {
+            display: none;
+         }
+    }
+    @media (max-width: 450px)
+    {
+        .toggle i
+    {
+        
+        font-size: 25px;
+        margin-left: 0.5cm;
+        transition: 0.5s;
+        &:hover
+        {
+            color: #eaab49;
+        }
+    }
+        .usre i,.heart i,.shop_icon i
+    {
+        font-size: 20px;
+        margin-left: 0.5cm;
+        transition: 0.5s;
+        &:hover
+        {
+            color: #eaab49;
+        }
+    }
+    .glass
+    {
+        display: block;
+    }
+    }
+    @media (max-width: 450px)
+    {
+        .hr_2
+        {
+            display: none;
+        }
+    }
